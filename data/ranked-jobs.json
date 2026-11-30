@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-07",
+  "generatedAt": "2026-11-30",
   "source": "Saramin MCP (대구 중심 + 청주·수도권·세종 일부) + 사용자 정의 7축 평가",
   "candidate": "박정연 · 계명대 중국어중국학과(문과) · 대구 거주 · 신입 · 정규직 희망 · 희망연봉 3,000만원 내외 (구글드라이브 정연/자소서 참조)",
   "criteria": {
@@ -26,6 +26,1188 @@
     }
   },
   "jobs": [
+    {
+      "id": "55701047",
+      "company": "주식회사 이룸스탭스",
+      "role": "경영팀 경리업무(결산·급여정산·회계·기타사무)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 4,
+        "benefits": 3,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 수성구",
+      "employmentType": "정규직",
+      "deadline": "D-15",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701047",
+      "recIdx": 55701047,
+      "matchReasons": [
+        "대구 소재 사무직",
+        "경력무관으로 신입 지원 가능",
+        "경리/회계 사무 전공무관"
+      ],
+      "missingKeywords": [
+        "급여/연봉 정보 미확인"
+      ],
+      "notes": null,
+      "score": 60,
+      "weighted": 42,
+      "grade": "B",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55700781",
+      "company": "화남건설(주)",
+      "role": "건설업 법무파트 팀장/팀원",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 3,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 수성구",
+      "employmentType": "정규직",
+      "deadline": "D-30",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700781",
+      "recIdx": 55700781,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 법무 사무직"
+      ],
+      "missingKeywords": [
+        "법무 관련 전공/자격 선호 가능성",
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 47,
+      "weighted": 33,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55700675",
+      "company": "(주)유덴트",
+      "role": "거래처 관리 및 영업(중고 장비 철수, 사무실 업무, 배송)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 1,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 중구",
+      "employmentType": "정규직",
+      "deadline": "D-30",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700675",
+      "recIdx": 55700675,
+      "matchReasons": [
+        "대구 소재",
+        "신입 채용",
+        "전공무관 영업관리"
+      ],
+      "missingKeywords": [
+        "복지 정보 미확인",
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 40,
+      "weighted": 28,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55700670",
+      "company": "중앙모터스(주)",
+      "role": "메르세데스-벤츠 공식딜러 대구전시장 영업사원",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 3,
+        "liberalArtsOk": 3,
+        "benefits": 3,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 수성구",
+      "employmentType": "정규직",
+      "deadline": "D-30",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700670",
+      "recIdx": 55700670,
+      "matchReasons": [
+        "대구 소재",
+        "신입/경력 가능",
+        "구내식당 등 복지 명시",
+        "전공무관 영업직"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인(인센티브형 가능성)"
+      ],
+      "notes": null,
+      "score": 64,
+      "weighted": 45,
+      "grade": "B",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699871",
+      "company": "(주)유덴트",
+      "role": "영업관리 정규직/계약직(신입사원) 모집",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 1,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 중구",
+      "employmentType": "정규직",
+      "deadline": "D-29",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699871",
+      "recIdx": 55699871,
+      "matchReasons": [
+        "대구 소재",
+        "신입사원 명시",
+        "전공무관 영업관리"
+      ],
+      "missingKeywords": [
+        "복지/급여 정보 미확인",
+        "일부 계약직 포함 가능성"
+      ],
+      "notes": null,
+      "score": 40,
+      "weighted": 28,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699515",
+      "company": "프로이멕스",
+      "role": "웹사이트/홈페이지 유지보수 관련 고객사 문의접수(CS)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 수성구",
+      "employmentType": "정규직",
+      "deadline": "D-22",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699515",
+      "recIdx": 55699515,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 CS직무",
+        "전공무관"
+      ],
+      "missingKeywords": [
+        "복지/급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 41,
+      "weighted": 29,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699487",
+      "company": "네오아크로보틱스",
+      "role": "디자인/홍보마케팅 직원 모집",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 4,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 북구",
+      "employmentType": "정규직",
+      "deadline": "D-29",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699487",
+      "recIdx": 55699487,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 마케팅",
+        "성과급 명시"
+      ],
+      "missingKeywords": [
+        "디자인 툴 역량 필요 가능성",
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 49,
+      "weighted": 34,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699483",
+      "company": "프로이멕스",
+      "role": "사무/경영지원 - 전자상거래 판촉/인쇄 거래처관리(신입/경력)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 수성구",
+      "employmentType": "정규직",
+      "deadline": "D-22",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699483",
+      "recIdx": 55699483,
+      "matchReasons": [
+        "대구 소재",
+        "신입/경력 명시",
+        "전공무관 사무/경영지원"
+      ],
+      "missingKeywords": [
+        "복지/급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 41,
+      "weighted": 29,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699482",
+      "company": "네오아크로보틱스",
+      "role": "과제기획/행정 직원 모집(대구지점)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 4,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 북구",
+      "employmentType": "정규직",
+      "deadline": "D-29",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699482",
+      "recIdx": 55699482,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 기획/행정",
+        "성과급 명시"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 49,
+      "weighted": 34,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699474",
+      "company": "(주)플러스메이커스",
+      "role": "소셜/캠페인 기획자(AE) 신입 및 경력",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 4,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 동구",
+      "employmentType": "정규직",
+      "deadline": "D-29",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699474",
+      "recIdx": 55699474,
+      "matchReasons": [
+        "대구 소재",
+        "신입 및 경력 모두 명시",
+        "상여금",
+        "마케팅 기획 전공무관"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 49,
+      "weighted": 34,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55697094",
+      "company": "(주)티에스코리아",
+      "role": "중국 소싱·무역 담당",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 5,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 수성구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697094",
+      "recIdx": 55697094,
+      "matchReasons": [
+        "대구 소재",
+        "중국어중국학과 전공 직접 연관(중국 소싱/무역)",
+        "경력무관"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인",
+        "중국어 회화 수준 요구 가능성"
+      ],
+      "notes": null,
+      "score": 44,
+      "weighted": 31,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55696710",
+      "company": "(주)라리베라",
+      "role": "인플루언서마케팅&온라인마케팅 외 정규직(경력무관)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 남구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55696710",
+      "recIdx": 55696710,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 마케팅직"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 37,
+      "weighted": 26,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55693476",
+      "company": "(주)데일리앤",
+      "role": "여성의류 쇼핑몰 고객상담 CS팀 정직원",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 2,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 동구",
+      "employmentType": "정규직",
+      "deadline": "D-27",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693476",
+      "recIdx": 55693476,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 CS",
+        "상여금 명시",
+        "전공무관"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 47,
+      "weighted": 33,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55693317",
+      "company": "(주)코슈코",
+      "role": "2026년 고객 상담원(CS) 정규직",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 2,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구",
+      "employmentType": "정규직",
+      "deadline": "채용시마감",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693317",
+      "recIdx": 55693317,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 CS 정규직",
+        "상여금 명시"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인",
+        "채용시 마감(조기마감 가능)"
+      ],
+      "notes": null,
+      "score": 47,
+      "weighted": 33,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55693207",
+      "company": "기준경영자금연구소",
+      "role": "운영지원팀 채용(추가 채용)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 남구",
+      "employmentType": "정규직",
+      "deadline": "D-57",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693207",
+      "recIdx": 55693207,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 운영지원(사무)"
+      ],
+      "missingKeywords": [
+        "회사 정보 제한적",
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 37,
+      "weighted": 26,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699584",
+      "company": "데자뷰메디스킨 대구점",
+      "role": "[주4일제] 대구점 상담실장(내방고객상담)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 2,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 중구",
+      "employmentType": "정규직",
+      "deadline": "D-29",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699584",
+      "recIdx": 55699584,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 상담직",
+        "주4일제 복지 명시"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 43,
+      "weighted": 30,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55697176",
+      "company": "(주)아이에스케이",
+      "role": "영업사원 모집",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 달서구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697176",
+      "recIdx": 55697176,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 영업"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 34,
+      "weighted": 24,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55697041",
+      "company": "중앙이비인후과의원",
+      "role": "수면센터 코디네이터 채용",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 중구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697041",
+      "recIdx": 55697041,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 CS/코디네이터"
+      ],
+      "missingKeywords": [
+        "의료 도메인 지식 필요 가능성",
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 34,
+      "weighted": 24,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55697154",
+      "company": "장가네제과",
+      "role": "디자인·온라인 마케팅 담당자",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 북구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697154",
+      "recIdx": 55697154,
+      "matchReasons": [
+        "대구 소재",
+        "경력무관 마케팅"
+      ],
+      "missingKeywords": [
+        "소규모 업체(복지 제한 가능)",
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 36,
+      "weighted": 25,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55696990",
+      "company": "주식회사에스에스클랜",
+      "role": "기존 거래처 전화관리 직원(초보·신입 환영)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 2,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 달서구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55696990",
+      "recIdx": 55696990,
+      "matchReasons": [
+        "대구 소재",
+        "신입 환영 명시",
+        "자율근무제 복지",
+        "전공무관 TM/영업관리"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 46,
+      "weighted": 32,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55693585",
+      "company": "비엔디에스씨주식회사",
+      "role": "2027 반하다한복 스타일리스트·상담실장(신입/1~3년차)",
+      "breakdown": {
+        "daegu": 5,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "대구 중구",
+      "employmentType": "정규직",
+      "deadline": "D-27",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693585",
+      "recIdx": 55693585,
+      "matchReasons": [
+        "대구 소재",
+        "신입 명시",
+        "경력무관 상담직"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 34,
+      "weighted": 24,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55701087",
+      "company": "세종에듀메이트",
+      "role": "학교·학원·서점 거래처 관리 및 영업관리, 납품 관리",
+      "breakdown": {
+        "daegu": 3,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "충북 청주시",
+      "employmentType": "정규직",
+      "deadline": "D-60",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701087",
+      "recIdx": 55701087,
+      "matchReasons": [
+        "청주 소재(대구 인근 허용권역)",
+        "경력무관 영업관리",
+        "퇴직금 명시"
+      ],
+      "missingKeywords": [
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 40,
+      "weighted": 28,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55700694",
+      "company": "해태철강목재",
+      "role": "[청주/TM/영업] 가구·목재·건축자재(초보도 가능)",
+      "breakdown": {
+        "daegu": 3,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 2,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "충북 청주시 상당구",
+      "employmentType": "정규직",
+      "deadline": "D-14",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700694",
+      "recIdx": 55700694,
+      "matchReasons": [
+        "청주 소재",
+        "경력무관, 초보 가능 명시"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 33,
+      "weighted": 23,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55689864",
+      "company": "엔씨에이취코리아(주)",
+      "role": "[외국계] NCH KOREA 설비효율 사업부 필드 영업직",
+      "breakdown": {
+        "daegu": 3,
+        "salary": 2,
+        "companyValue": 3,
+        "liberalArtsOk": 2,
+        "benefits": 2,
+        "majorAny": 2,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "충북 청주시",
+      "employmentType": "정규직",
+      "deadline": "D-31",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55689864",
+      "recIdx": 55689864,
+      "matchReasons": [
+        "청주 소재",
+        "신입/경력 가능",
+        "외국계 기업(기업가치 양호 추정)",
+        "주40시간제 준수"
+      ],
+      "missingKeywords": [
+        "영업직 특성상 기술 이해 필요 가능성",
+        "급여 정보 미확인"
+      ],
+      "notes": null,
+      "score": 46,
+      "weighted": 32,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55697255",
+      "company": "신진웰푸드주식회사",
+      "role": "온라인 스토어 운영 및 디자인 담당자",
+      "breakdown": {
+        "daegu": 3,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 3,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "세종특별자치시",
+      "employmentType": "정규직",
+      "deadline": "D-18",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697255",
+      "recIdx": 55697255,
+      "matchReasons": [
+        "세종 소재(허용권역)",
+        "경력무관 마케팅/운영"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 34,
+      "weighted": 24,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55689951",
+      "company": "(주)정상어학원세종국제분원",
+      "role": "행정팀 스텝 - 사무행정직원",
+      "breakdown": {
+        "daegu": 3,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 4,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "세종특별자치시",
+      "employmentType": "정규직",
+      "deadline": "D-27",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55689951",
+      "recIdx": 55689951,
+      "matchReasons": [
+        "세종 소재(허용권역)",
+        "경력무관 사무행정",
+        "전공무관"
+      ],
+      "missingKeywords": [
+        "급여/복지 정보 미확인"
+      ],
+      "notes": null,
+      "score": 41,
+      "weighted": 29,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55700539",
+      "company": "에비아의원",
+      "role": "[명동] 상담실장 채용(영어/중국어/일본어 가능자)",
+      "breakdown": {
+        "daegu": 1,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 5,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "서울 중구",
+      "employmentType": "정규직",
+      "deadline": "채용시마감",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700539",
+      "recIdx": 55700539,
+      "matchReasons": [
+        "중국어 활용 직무로 전공 직접 연관",
+        "신입/경력 가능",
+        "CS/상담 문과 적합"
+      ],
+      "missingKeywords": [
+        "대구에서 원거리(수도권)",
+        "급여 정보 미확인",
+        "채용시 마감"
+      ],
+      "notes": null,
+      "score": 50,
+      "weighted": 35,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699387",
+      "company": "뽀송의원",
+      "role": "[강남피부과/3600~] 일본어/영어/중국어 코디네이터",
+      "breakdown": {
+        "daegu": 1,
+        "salary": 3,
+        "companyValue": 2,
+        "liberalArtsOk": 5,
+        "benefits": 2,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "서울 강남구",
+      "employmentType": "정규직",
+      "deadline": "D-29",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699387",
+      "recIdx": 55699387,
+      "matchReasons": [
+        "중국어 활용 직무로 전공 직접 연관",
+        "연봉 3600만원 이상 명시(희망연봉 상회)",
+        "점심식사 제공"
+      ],
+      "missingKeywords": [
+        "대구에서 원거리(수도권)",
+        "경력무관이나 어학 실무 수준 요구 가능"
+      ],
+      "notes": null,
+      "score": 51,
+      "weighted": 36,
+      "grade": "C",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55699176",
+      "company": "(주)스타에이치알",
+      "role": "신입가능/인천공항1터미널 공항근무(중국어활용) 텍스리펀드",
+      "breakdown": {
+        "daegu": 1,
+        "salary": 1,
+        "companyValue": 1,
+        "liberalArtsOk": 4,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "서울 강서구",
+      "employmentType": "정규직",
+      "deadline": "채용시마감",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699176",
+      "recIdx": 55699176,
+      "matchReasons": [
+        "중국어 활용 직무로 전공 직접 연관",
+        "신입가능 명시",
+        "주40시간제 준수"
+      ],
+      "missingKeywords": [
+        "대구에서 원거리(수도권)",
+        "급여 정보 미확인",
+        "채용시 마감"
+      ],
+      "notes": null,
+      "score": 36,
+      "weighted": 25,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
+    {
+      "id": "55698974",
+      "company": "프로젝트유의원",
+      "role": "[홍대 피부과] 한-중-일-영 상담실장 모집(최고대우)",
+      "breakdown": {
+        "daegu": 1,
+        "salary": 2,
+        "companyValue": 2,
+        "liberalArtsOk": 5,
+        "benefits": 1,
+        "majorAny": 3,
+        "publicJob": 0
+      },
+      "filterFlags": {
+        "hasWrittenTest": false,
+        "isRegular": true,
+        "isNewOrAny": true,
+        "isSciTechPro": false
+      },
+      "location": "서울 마포구",
+      "employmentType": "정규직",
+      "deadline": "D-28",
+      "writtenTest": "확인 불가",
+      "url": "https://saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55698974",
+      "recIdx": 55698974,
+      "matchReasons": [
+        "중국어 포함 다국어 상담 직무로 전공 직접 연관",
+        "경력무관"
+      ],
+      "missingKeywords": [
+        "대구에서 원거리(수도권)",
+        "급여 구체 수치 미확인(최고대우 표현뿐)"
+      ],
+      "notes": null,
+      "score": 44,
+      "weighted": 31,
+      "grade": "D",
+      "firstSeenAt": "2026-11-30T00:16:56.859Z"
+    },
     {
       "id": "55219943",
       "company": "시지W동물의료센터",
